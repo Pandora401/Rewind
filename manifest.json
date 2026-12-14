@@ -1,0 +1,96 @@
+{
+  "manifest_version": 3,
+  "name": "Rewind 2015",
+  "version": "1.0.0",
+  "description": "Makes YouTube and Google Search look the way they did in 2015. One switch turns it on or off.",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "declarativeNetRequest"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://www.google.com/*",
+    "https://www.google.com.au/*",
+    "https://www.google.co.nz/*",
+    "https://www.google.co.uk/*",
+    "https://www.google.ca/*",
+    "https://www.google.ie/*",
+    "https://www.google.co.in/*",
+    "https://www.google.co.za/*",
+    "https://www.google.com.sg/*",
+    "https://www.google.com.ph/*",
+    "https://www.google.com.my/*",
+    "https://www.google.de/*",
+    "https://www.google.fr/*",
+    "https://www.google.es/*",
+    "https://www.google.it/*",
+    "https://www.google.nl/*",
+    "https://www.google.se/*",
+    "https://www.google.com.br/*",
+    "https://www.google.com.mx/*",
+    "https://www.google.co.jp/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Rewind 2015",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/on-16.png",
+      "32": "icons/on-32.png",
+      "48": "icons/on-48.png",
+      "128": "icons/on-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/on-16.png",
+    "32": "icons/on-32.png",
+    "48": "icons/on-48.png",
+    "128": "icons/on-128.png"
+  },
+  "commands": {
+    "toggle-rewind": {
+      "suggested_key": { "default": "Alt+Shift+R" },
+      "description": "Turn Rewind 2015 on or off"
+    }
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "google_light", "enabled": true, "path": "rules/google-light.json" }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["content/youtube.css"],
+      "js": ["content/youtube.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.google.com/*",
+        "https://www.google.com.au/*",
+        "https://www.google.co.nz/*",
+        "https://www.google.co.uk/*",
+        "https://www.google.ca/*",
+        "https://www.google.ie/*",
+        "https://www.google.co.in/*",
+        "https://www.google.co.za/*",
+        "https://www.google.com.sg/*",
+        "https://www.google.com.ph/*",
+        "https://www.google.com.my/*",
+        "https://www.google.de/*",
+        "https://www.google.fr/*",
+        "https://www.google.es/*",
+        "https://www.google.it/*",
+        "https://www.google.nl/*",
+        "https://www.google.se/*",
+        "https://www.google.com.br/*",
+        "https://www.google.com.mx/*",
+        "https://www.google.co.jp/*"
+      ],
+      "css": ["content/google.css"],
+      "js": ["content/google.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

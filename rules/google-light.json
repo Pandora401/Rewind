@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Sec-CH-Prefers-Color-Scheme", "operation": "set", "value": "\"light\"" }
+      ]
+    },
+    "condition": {
+      "regexFilter": "^https://www\\.google\\.[a-z.]+/(search|webhp|\\?|#|$)",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]

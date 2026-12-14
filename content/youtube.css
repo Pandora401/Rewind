@@ -1,0 +1,1546 @@
+html[data-rewind="on"] {
+  --rw-red: #e62117;
+  --rw-red-dark: #cc181e;
+  --rw-blue: #167ac6;
+  --rw-link: #128ee9;
+  --rw-text: #222;
+  --rw-text-2: #333;
+  --rw-muted: #767676;
+  --rw-bg: #f1f1f1;
+  --rw-card: #fff;
+  --rw-border: #e2e2e2;
+  --rw-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  --rw-font: Arial, Helvetica, sans-serif;
+  --rw-logo: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='73' height='30' viewBox='0 0 73 30'><defs><linearGradient id='r' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='%23e62117'/><stop offset='1' stop-color='%23c4170f'/></linearGradient></defs><text x='0' y='24.5' font-family='Arial, Helvetica, sans-serif' font-weight='bold' font-size='27' textLength='31' lengthAdjust='spacingAndGlyphs' fill='%23231f20'>You</text><rect x='33' y='0.5' width='40' height='29' rx='7' fill='url(%23r)'/><text x='36' y='24.5' font-family='Arial, Helvetica, sans-serif' font-weight='bold' font-size='27' textLength='34' lengthAdjust='spacingAndGlyphs' fill='%23fff'>Tube</text></svg>");
+  --rw-subscribe-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='12' viewBox='0 0 16 12'><rect width='16' height='12' rx='3' fill='%23fff'/><path d='M6 3l5 3-5 3z' fill='%23e62117'/></svg>");
+  --ytd-masthead-height: 50px !important;
+
+  &,
+  &[dark],
+  [dark],
+  [darker-dark-theme],
+  [is-dark-theme],
+  ytd-app,
+  ytd-masthead,
+  ytd-popup-container,
+  tp-yt-iron-dropdown {
+    color-scheme: light !important;
+    --yt-spec-base-background: #f1f1f1 !important;
+    --yt-spec-raised-background: #fff !important;
+    --yt-spec-menu-background: #fff !important;
+    --yt-spec-inverted-background: #222 !important;
+    --yt-spec-general-background-a: #f1f1f1 !important;
+    --yt-spec-general-background-b: #f1f1f1 !important;
+    --yt-spec-general-background-c: #e8e8e8 !important;
+    --yt-spec-brand-background-solid: #fff !important;
+    --yt-spec-brand-background-primary: #fff !important;
+    --yt-spec-brand-background-secondary: #fff !important;
+    --yt-spec-text-primary: #222 !important;
+    --yt-spec-text-primary-inverse: #fff !important;
+    --yt-spec-text-secondary: #767676 !important;
+    --yt-spec-text-disabled: #b8b8b8 !important;
+    --yt-spec-call-to-action: #167ac6 !important;
+    --yt-spec-call-to-action-inverse: #167ac6 !important;
+    --yt-spec-icon-active-other: #555 !important;
+    --yt-spec-icon-inactive: #767676 !important;
+    --yt-spec-icon-disabled: #b8b8b8 !important;
+    --yt-spec-10-percent-layer: #e2e2e2 !important;
+    --yt-spec-badge-chip-background: #f1f1f1 !important;
+    --yt-spec-button-chip-background-hover: #e8e8e8 !important;
+    --yt-spec-static-brand-red: #e62117 !important;
+    --yt-spec-brand-icon-active: #e62117 !important;
+    --yt-spec-brand-button-background: #e62117 !important;
+    --yt-spec-touch-response: rgba(0, 0, 0, 0.05) !important;
+    --yt-spec-outline: #d3d3d3 !important;
+    --yt-spec-additive-background: rgba(0, 0, 0, 0.05) !important;
+    --yt-spec-mono-tonal-hover: #e8e8e8 !important;
+    --yt-spec-wordmark-text: #222 !important;
+    --yt-spec-shadow: rgba(0, 0, 0, 0.1) !important;
+    --yt-spec-static-overlay-background-heavy: rgba(0, 0, 0, 0.75) !important;
+    --yt-sys-color-baseline--base-background: #f1f1f1 !important;
+    --yt-sys-color-baseline--raised-background: #fff !important;
+    --yt-sys-color-baseline--menu-background: #fff !important;
+    --yt-sys-color-baseline--inverted-background: #222 !important;
+    --yt-sys-color-baseline--additive-background: rgba(0, 0, 0, 0.05) !important;
+    --yt-sys-color-baseline--button-chip-background-hover: #e8e8e8 !important;
+    --yt-sys-color-baseline--mono-tonal-hover: #e8e8e8 !important;
+    --yt-sys-color-baseline--tonal-wash: rgba(0, 0, 0, 0.05) !important;
+    --yt-sys-color-baseline--touch-response: rgba(0, 0, 0, 0.1) !important;
+    --yt-sys-color-baseline--outline: #d3d3d3 !important;
+    --yt-sys-color-baseline--call-to-action: #167ac6 !important;
+    --yt-sys-color-baseline--text-primary: #222 !important;
+    --yt-sys-color-baseline--text-primary-inverse: #fff !important;
+    --yt-sys-color-baseline--text-secondary: #767676 !important;
+    --yt-sys-color-baseline--text-disabled: #b8b8b8 !important;
+    --yt-sys-color-baseline--static-brand-red: #e62117 !important;
+    --yt-sys-color-baseline--wordmark-text: #222 !important;
+    --yt-sys-color-baseline--badge-chip-background: #f1f1f1 !important;
+    --yt-sys-color-baseline--10-percent-layer: #e2e2e2 !important;
+    --yt-sys-color-baseline--icon-active-other: #555 !important;
+    --yt-sys-color-baseline--icon-inactive: #767676 !important;
+    --yt-sys-color-baseline--icon-disabled: #b8b8b8 !important;
+    --yt-sys-color-baseline--general-background-a: #f1f1f1 !important;
+    --yt-sys-color-baseline--general-background-b: #f1f1f1 !important;
+    --yt-sys-color-baseline--general-background-c: #e8e8e8 !important;
+    --yt-sys-color-baseline--brand-background-solid: #fff !important;
+  }
+
+  body,
+  ytd-app {
+    background: var(--rw-bg) !important;
+    color: var(--rw-text) !important;
+    font-family: var(--rw-font) !important;
+  }
+
+  ytd-app {
+    --ytd-masthead-height: 50px !important;
+  }
+
+  :is(ytd-app, ytd-popup-container, tp-yt-iron-dropdown) :not(.html5-video-player *, tp-yt-paper-spinner-lite *, tp-yt-paper-spinner *, tp-yt-paper-toggle-button *, [class*="Spinner"], [class*="spinner"], [class*="IconBadgeShapeBadge"], #notification-count, .rw-keep-round) {
+    font-family: var(--rw-font) !important;
+    border-radius: 0 !important;
+  }
+
+  ytd-app a {
+    text-decoration: none;
+  }
+
+  yt-light-shape,
+  [class*="LightShapeHost"],
+  #frosted-glass,
+  #cinematics,
+  #cinematic-container,
+  #cinematics-full-bleed-container,
+  ytd-watch-flexy #cinematics-container {
+    display: none !important;
+  }
+
+  ytd-app :is(button, a)[class~="ytSpecButtonShapeNextTonal"],
+  ytd-app :is(button, a)[class~="ytSpecButtonShapeNextOutline"],
+  ytd-app :is(button, a)[class*="yt-spec-button-shape-next--tonal"],
+  ytd-app :is(button, a)[class*="yt-spec-button-shape-next--outline"] {
+    background: #f8f8f8 !important;
+    border: 1px solid #d3d3d3 !important;
+    color: var(--rw-text-2) !important;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05) !important;
+    border-radius: 2px !important;
+    height: 28px !important;
+    padding: 0 10px !important;
+    font: bold 11px var(--rw-font) !important;
+  }
+
+  ytd-app :is(button, a)[class~="ytSpecButtonShapeNextTonal"]:hover,
+  ytd-app :is(button, a)[class~="ytSpecButtonShapeNextOutline"]:hover,
+  ytd-app :is(button, a)[class*="yt-spec-button-shape-next--tonal"]:hover,
+  ytd-app :is(button, a)[class*="yt-spec-button-shape-next--outline"]:hover {
+    background: #f0f0f0 !important;
+    border-color: #c6c6c6 !important;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.1) !important;
+  }
+
+  ytd-app :is(button, a)[class~="ytSpecButtonShapeNextFilled"],
+  ytd-app :is(button, a)[class*="yt-spec-button-shape-next--filled"] {
+    background: var(--rw-blue) !important;
+    border: 1px solid var(--rw-blue) !important;
+    color: #fff !important;
+    border-radius: 2px !important;
+    height: 28px !important;
+    padding: 0 10px !important;
+    font: bold 11px var(--rw-font) !important;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05) !important;
+  }
+
+  ytd-app :is(button, a)[class~="ytSpecButtonShapeNextFilled"]:hover,
+  ytd-app :is(button, a)[class*="yt-spec-button-shape-next--filled"]:hover {
+    background: #126db3 !important;
+  }
+
+  ytd-app :is(button, a)[class~="ytSpecButtonShapeNextText"],
+  ytd-app :is(button, a)[class*="yt-spec-button-shape-next--text"] {
+    border-radius: 2px !important;
+  }
+
+  ytd-app :is(button, a)[class*="ShapeNextButtonTextContent"],
+  ytd-app [class*="ShapeNextButtonTextContent"] {
+    font: inherit !important;
+  }
+
+  #masthead-container,
+  ytd-masthead,
+  ytd-masthead #background,
+  ytd-masthead #container {
+    background: #fff !important;
+  }
+
+  #masthead-container {
+    border-bottom: 1px solid #e8e8e8 !important;
+    box-shadow: none !important;
+  }
+
+  ytd-masthead,
+  ytd-masthead #container {
+    height: 50px !important;
+  }
+
+  ytd-masthead #container {
+    padding: 0 16px 0 14px !important;
+    justify-content: flex-start !important;
+  }
+
+  ytd-masthead #start {
+    flex: 0 0 auto !important;
+    gap: 4px;
+  }
+
+  :is(ytd-masthead, #guide-content) #start ytd-topbar-logo-renderer {
+    order: 1;
+  }
+
+  :is(ytd-masthead, #guide-content) #start #guide-button {
+    order: 2;
+    margin: 0 0 0 10px !important;
+    padding: 0 !important;
+    width: 30px !important;
+    height: 30px !important;
+    color: var(--rw-red-dark) !important;
+  }
+
+  :is(ytd-masthead, #guide-content) #start #guide-button button {
+    width: 30px !important;
+    height: 30px !important;
+    padding: 5px !important;
+  }
+
+  :is(ytd-masthead, #guide-content) #start #guide-button yt-icon {
+    color: var(--rw-red-dark) !important;
+    fill: var(--rw-red-dark) !important;
+  }
+
+  #guide-content #header {
+    height: 50px !important;
+    background: #fff !important;
+    border-bottom: 1px solid #e8e8e8 !important;
+  }
+
+  #guide-content #header #guide-button yt-icon {
+    color: var(--rw-red-dark) !important;
+    fill: var(--rw-red-dark) !important;
+  }
+
+  ytd-topbar-logo-renderer {
+    display: flex !important;
+    align-items: flex-start !important;
+    width: auto !important;
+    padding: 0 !important;
+  }
+
+  ytd-topbar-logo-renderer a#logo {
+    display: block !important;
+    width: 73px !important;
+    height: 30px !important;
+    padding: 0 !important;
+    background: var(--rw-logo) no-repeat left center / 73px 30px !important;
+  }
+
+  ytd-topbar-logo-renderer a#logo > *,
+  ytd-topbar-logo-renderer ytd-yoodle-renderer {
+    visibility: hidden !important;
+    width: 73px !important;
+    height: 30px !important;
+    overflow: hidden !important;
+  }
+
+  ytd-topbar-logo-renderer #country-code {
+    position: static !important;
+    margin: -2px 0 0 2px !important;
+    color: var(--rw-muted) !important;
+    font: 9px var(--rw-font) !important;
+    text-transform: uppercase;
+  }
+
+  ytd-masthead #center {
+    flex: 0 1 650px !important;
+    max-width: 650px !important;
+    margin: 0 auto 0 30px !important;
+    justify-content: flex-start !important;
+  }
+
+  ytd-masthead #voice-search-button,
+  ytd-masthead #ai-companion-button,
+  ytd-masthead #skip-navigation {
+    display: none !important;
+  }
+
+  yt-searchbox,
+  ytd-searchbox {
+    flex: 1 1 auto !important;
+    max-width: 650px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  yt-searchbox .ytSearchboxComponentInputBox,
+  ytd-searchbox #container {
+    height: 29px !important;
+    min-height: 29px !important;
+    margin: 0 !important;
+    padding: 0 6px !important;
+    background: #fff !important;
+    border: 1px solid #ccc !important;
+    border-right: 0 !important;
+    border-radius: 2px 0 0 2px !important;
+    box-shadow: inset 0 1px 2px #eee !important;
+  }
+
+  yt-searchbox .ytSearchboxComponentInputBox:focus-within,
+  ytd-searchbox[has-focus] #container {
+    border-color: #1c62b9 !important;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+  }
+
+  yt-searchbox .ytSearchboxComponentInputBox::before,
+  yt-searchbox .ytSearchboxComponentInputBox > :is(yt-icon, .ytSearchboxComponentInnerSearchIcon, [class*="InnerSearchIcon"]) {
+    display: none !important;
+  }
+
+  yt-searchbox input,
+  ytd-searchbox input {
+    font: 16px var(--rw-font) !important;
+    color: var(--rw-text) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+
+  yt-searchbox .ytSearchboxComponentSearchButton,
+  ytd-searchbox #search-icon-legacy {
+    width: 65px !important;
+    height: 31px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #f8f8f8 !important;
+    border: 1px solid #d3d3d3 !important;
+    border-radius: 0 2px 2px 0 !important;
+    color: #333 !important;
+    box-shadow: none !important;
+  }
+
+  yt-searchbox .ytSearchboxComponentSearchButton:hover,
+  ytd-searchbox #search-icon-legacy:hover {
+    background: #f0f0f0 !important;
+    border-color: #c6c6c6 !important;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.1) !important;
+  }
+
+  yt-searchbox .ytSearchboxComponentSearchButton :is(svg, yt-icon),
+  ytd-searchbox #search-icon-legacy :is(svg, yt-icon) {
+    width: 18px !important;
+    height: 18px !important;
+    color: #555 !important;
+    fill: #555 !important;
+  }
+
+  .ytSearchboxComponentSuggestionsContainer,
+  .sbdd_a,
+  .gstl_50 {
+    background: #fff !important;
+    border: 1px solid #ccc !important;
+    border-top: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2) !important;
+    margin-top: 0 !important;
+    padding: 0 !important;
+  }
+
+  .ytSearchboxComponentSuggestionsContainer * {
+    font-family: var(--rw-font) !important;
+    color: var(--rw-text) !important;
+  }
+
+  ytd-masthead #end {
+    margin-left: auto !important;
+    gap: 8px;
+  }
+
+  ytd-masthead #end .rw-upload {
+    display: inline-flex;
+    align-items: center;
+    height: 28px;
+    padding: 0 10px;
+    background: #f8f8f8;
+    border: 1px solid #d3d3d3;
+    border-radius: 2px;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05);
+    color: var(--rw-text-2);
+    font: bold 11px var(--rw-font);
+    text-decoration: none;
+    white-space: nowrap;
+    box-sizing: border-box;
+    border-radius: 2px !important;
+  }
+
+  ytd-masthead #end .rw-upload:hover {
+    background: #f0f0f0;
+    border-color: #c6c6c6;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.1);
+  }
+
+  ytd-masthead #buttons ytd-button-renderer:has(button[aria-label="Create"]),
+  ytd-masthead #buttons ytd-topbar-menu-button-renderer:has(button[aria-label="Create"]),
+  ytd-masthead #buttons ytd-topbar-menu-button-renderer:has([aria-label="Create"]) {
+    display: none !important;
+  }
+
+  ytd-masthead #end :is(yt-icon, svg) {
+    color: var(--rw-muted) !important;
+    fill: currentColor;
+  }
+
+  ytd-masthead #end a[href*="accounts.google.com"],
+  ytd-masthead #end a[href*="ServiceLogin"] {
+    background: var(--rw-blue) !important;
+    border: 1px solid var(--rw-blue) !important;
+    color: #fff !important;
+    border-radius: 2px !important;
+    height: 28px !important;
+    padding: 0 10px !important;
+    font: bold 11px var(--rw-font) !important;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05) !important;
+  }
+
+  ytd-masthead #end a[href*="accounts.google.com"]:hover,
+  ytd-masthead #end a[href*="ServiceLogin"]:hover {
+    background: #126db3 !important;
+  }
+
+  ytd-masthead #end a[href*="accounts.google.com"] [class*="ShapeNextIcon"],
+  ytd-masthead #end a[href*="ServiceLogin"] [class*="ShapeNextIcon"] {
+    display: none !important;
+  }
+
+  ytd-masthead #end a[href*="accounts.google.com"] *,
+  ytd-masthead #end a[href*="ServiceLogin"] * {
+    color: #fff !important;
+  }
+
+  ytd-masthead #avatar-btn,
+  ytd-masthead #avatar-btn img {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  tp-yt-app-drawer#guide #contentContainer,
+  #guide-wrapper,
+  #guide-content,
+  #guide-inner-content,
+  ytd-guide-renderer {
+    background: #fff !important;
+  }
+
+  #guide-content {
+    border-right: 1px solid #e8e8e8 !important;
+  }
+
+  tp-yt-app-drawer#guide #contentContainer {
+    box-shadow: none !important;
+  }
+
+  ytd-guide-renderer #footer,
+  ytd-guide-section-renderer:has(a[href*="youtubekids.com"]),
+  ytd-guide-section-renderer:has(a[href*="studio.youtube.com"]):has(a[href*="music.youtube.com"]) {
+    display: none !important;
+  }
+
+  ytd-guide-section-renderer {
+    border-bottom: 1px solid #e8e8e8 !important;
+    padding: 8px 0 !important;
+    margin: 0 !important;
+  }
+
+  ytd-guide-section-renderer #guide-section-title {
+    color: var(--rw-red) !important;
+    font: bold 11px var(--rw-font) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0 !important;
+    padding: 6px 0 6px 22px !important;
+    margin: 0 !important;
+  }
+
+  ytd-guide-entry-renderer,
+  ytd-guide-collapsible-entry-renderer {
+    margin: 0 !important;
+  }
+
+  ytd-guide-entry-renderer tp-yt-paper-item,
+  ytd-guide-collapsible-entry-renderer tp-yt-paper-item {
+    min-height: 28px !important;
+    height: 28px !important;
+    padding: 0 12px 0 22px !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+  }
+
+  ytd-guide-entry-renderer:hover tp-yt-paper-item {
+    background: #f1f1f1 !important;
+  }
+
+  ytd-guide-entry-renderer[active] tp-yt-paper-item {
+    background: var(--rw-red) !important;
+  }
+
+  ytd-guide-entry-renderer :is(.title, yt-formatted-string),
+  ytd-guide-collapsible-entry-renderer :is(.title, yt-formatted-string) {
+    font: 13px var(--rw-font) !important;
+    color: var(--rw-text) !important;
+  }
+
+  ytd-guide-entry-renderer[active] :is(.title, yt-formatted-string) {
+    color: #fff !important;
+    font-weight: bold !important;
+  }
+
+  ytd-guide-entry-renderer :is(yt-icon, .guide-icon),
+  ytd-guide-collapsible-entry-renderer :is(yt-icon, .guide-icon) {
+    width: 20px !important;
+    height: 20px !important;
+    margin-right: 12px !important;
+    color: #767676 !important;
+  }
+
+  ytd-guide-entry-renderer[active] :is(yt-icon, .guide-icon) {
+    color: #fff !important;
+  }
+
+  ytd-guide-entry-renderer img,
+  ytd-guide-entry-renderer yt-img-shadow {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  ytd-mini-guide-renderer {
+    background: #fff !important;
+    border-right: 1px solid #e8e8e8 !important;
+  }
+
+  ytd-mini-guide-entry-renderer {
+    border-radius: 0 !important;
+    background: transparent !important;
+  }
+
+  ytd-mini-guide-entry-renderer:hover {
+    background: #f1f1f1 !important;
+  }
+
+  ytd-mini-guide-entry-renderer[aria-selected="true"] yt-icon,
+  ytd-mini-guide-entry-renderer:has(a[aria-current="page"]) yt-icon {
+    color: var(--rw-red) !important;
+  }
+
+  ytd-mini-guide-entry-renderer yt-icon {
+    color: #767676 !important;
+  }
+
+  ytd-mini-guide-entry-renderer .title {
+    font: 10px var(--rw-font) !important;
+    color: var(--rw-muted) !important;
+  }
+
+  ytd-guide-entry-renderer:has(a[title="Shorts"]),
+  ytd-mini-guide-entry-renderer:has(a[title="Shorts"]),
+  ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+  ytd-reel-shelf-renderer,
+  ytd-rich-shelf-renderer[is-shorts],
+  ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+  ytd-rich-section-renderer:has(ytm-shorts-lockup-view-model),
+  ytd-rich-section-renderer:has(ytm-shorts-lockup-view-model-v2),
+  grid-shelf-view-model:has(ytm-shorts-lockup-view-model),
+  grid-shelf-view-model:has(ytm-shorts-lockup-view-model-v2),
+  ytd-item-section-renderer:has(> #contents > grid-shelf-view-model:only-child):has(ytm-shorts-lockup-view-model-v2),
+  ytd-video-renderer:has(a[href^="/shorts/"]),
+  ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+  yt-lockup-view-model:has(a[href^="/shorts/"]),
+  ytd-statement-banner-renderer,
+  ytd-brand-video-singleton-renderer,
+  ytd-brand-video-shelf-renderer,
+  ytd-banner-promo-renderer,
+  #big-yoodle {
+    display: none !important;
+  }
+
+  ytd-page-manager {
+    background: var(--rw-bg) !important;
+  }
+
+  :is(ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer, ytd-promoted-sparkles-web-renderer) {
+    color: var(--rw-text) !important;
+  }
+
+  :is(ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer, ytd-promoted-sparkles-web-renderer) :is(span, div, h3, p, a):not([class*="ShapeNext"], [class*="ShapeNext"] *, badge-shape, badge-shape *) {
+    color: inherit !important;
+  }
+
+  :is(ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer) :is([class*="Headline"], [class*="headline"], [class*="Title"], [class*="title"]):not([class*="ShapeNext"]) {
+    color: var(--rw-blue) !important;
+  }
+
+  ytd-browse,
+  ytd-search,
+  ytd-watch-flexy,
+  ytd-two-column-browse-results-renderer {
+    background: var(--rw-bg) !important;
+  }
+
+  ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #header,
+  ytd-browse[page-subtype="home"] #chips-wrapper,
+  ytd-browse[page-subtype="home"] ytd-feed-filter-chip-bar-renderer,
+  ytd-browse[page-subtype="subscriptions"] ytd-rich-grid-renderer > #header chip-bar-view-model {
+    display: none !important;
+  }
+
+  ytd-rich-grid-renderer {
+    --rw-cols: 4;
+    --ytd-rich-grid-items-per-row: var(--rw-cols) !important;
+    --ytd-rich-grid-posts-per-row: var(--rw-cols) !important;
+    --ytd-rich-grid-slim-items-per-row: 6 !important;
+    --ytd-rich-grid-item-margin: 10px !important;
+    --ytd-rich-grid-item-min-width: 196px !important;
+    --ytd-rich-grid-item-max-width: 196px !important;
+    --ytd-rich-grid-content-offset-top: 0px !important;
+    width: auto !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 10px 0 0 !important;
+  }
+
+  ytd-rich-grid-renderer > #contents {
+    box-sizing: content-box !important;
+    width: calc(var(--rw-cols) * 206px) !important;
+    max-width: calc(100% - 40px) !important;
+    margin: 0 auto 20px !important;
+    padding: 15px 5px 0 15px !important;
+    background: var(--rw-card) !important;
+    box-shadow: var(--rw-shadow) !important;
+    justify-content: flex-start !important;
+  }
+
+  ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #contents::before,
+  ytd-browse[page-subtype="subscriptions"] ytd-rich-grid-renderer > #contents::before {
+    content: "Recommended";
+    display: block;
+    flex: 0 0 100%;
+    width: 100%;
+    margin: 0 0 12px;
+    padding: 0 0 10px;
+    border-bottom: 1px solid var(--rw-border);
+    font: 15px var(--rw-font);
+    color: var(--rw-text);
+  }
+
+  ytd-browse[page-subtype="subscriptions"] ytd-rich-grid-renderer > #contents::before {
+    content: "Uploads from your subscriptions";
+  }
+
+  ytd-rich-grid-renderer > #header {
+    box-sizing: content-box !important;
+    width: calc(var(--rw-cols) * 206px) !important;
+    max-width: calc(100% - 40px) !important;
+    margin: 0 auto !important;
+    padding: 0 5px 10px 15px !important;
+  }
+
+  ytd-rich-item-renderer {
+    width: 196px !important;
+    max-width: 196px !important;
+    min-width: 196px !important;
+    margin: 0 10px 20px 0 !important;
+  }
+
+  ytd-rich-item-renderer[is-in-first-column] {
+    margin-left: 0 !important;
+  }
+
+  ytd-rich-section-renderer {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 20px !important;
+  }
+
+  ytd-rich-grid-row,
+  ytd-rich-grid-row > #contents {
+    display: contents !important;
+  }
+
+  ytd-rich-item-renderer .ytLockupViewModelVertical .ytLockupMetadataViewModelAvatar,
+  ytd-rich-item-renderer #avatar-container,
+  ytd-rich-item-renderer #avatar-link,
+  ytd-rich-grid-media #avatar-link {
+    display: none !important;
+  }
+
+  ytd-rich-item-renderer .ytLockupViewModelVertical .ytLockupViewModelMetadata,
+  ytd-rich-grid-media #details {
+    margin-top: 6px !important;
+    padding: 0 !important;
+  }
+
+  ytd-rich-item-renderer .ytLockupMetadataViewModelHost,
+  ytd-rich-item-renderer .ytLockupMetadataViewModelTextContainer {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  ytd-rich-item-renderer .ytLockupMetadataViewModelHeadingReset,
+  ytd-rich-item-renderer .ytLockupMetadataViewModelTitle {
+    margin: 0 0 2px !important;
+  }
+
+  ytd-rich-item-renderer :is(.ytLockupMetadataViewModelTitle, .ytLockupMetadataViewModelTitle *, #video-title, #video-title-link),
+  ytd-search :is(.ytLockupMetadataViewModelTitle, .ytLockupMetadataViewModelTitle *),
+  ytd-grid-video-renderer :is(#video-title, #video-title *) {
+    color: var(--rw-blue) !important;
+    font: bold 13px/1.3 var(--rw-font) !important;
+    letter-spacing: 0 !important;
+  }
+
+  ytd-rich-item-renderer .ytLockupMetadataViewModelTitle:hover *,
+  ytd-rich-item-renderer #video-title-link:hover #video-title {
+    text-decoration: underline !important;
+  }
+
+  :is(ytd-rich-item-renderer, ytd-search, #related, ytd-grid-video-renderer) :is(.ytContentMetadataViewModelMetadataText, .ytContentMetadataViewModelMetadataText *, .ytContentMetadataViewModelDelimiter, #metadata-line, #metadata-line span, ytd-channel-name, ytd-channel-name a, ytd-channel-name yt-formatted-string) {
+    font: 11px/1.45 var(--rw-font) !important;
+    color: var(--rw-muted) !important;
+    letter-spacing: 0 !important;
+  }
+
+  ytd-rich-item-renderer .ytContentMetadataViewModelMetadataRow:first-child:has(a)::before,
+  #related .ytContentMetadataViewModelMetadataRow:first-child:has(a, .ytAttributedStringLinkInheritColor):not(:has(.ytContentMetadataViewModelLeadingIcon))::before {
+    content: "by ";
+    font: 11px var(--rw-font);
+    color: var(--rw-muted);
+    margin-right: 3px;
+  }
+
+  :is(ytd-rich-item-renderer, ytd-search, #related) :is(.ytContentMetadataViewModelMetadataText a, ytd-channel-name a):hover {
+    color: var(--rw-blue) !important;
+  }
+
+  :is(ytd-app, ytd-popup-container) :is(yt-thumbnail-view-model, .ytThumbnailViewModelImage, ytd-thumbnail, ytd-thumbnail a#thumbnail, yt-image, .ytCoreImageHost, ytd-playlist-thumbnail) {
+    border-radius: 0 !important;
+  }
+
+  yt-thumbnail-view-model .ytThumbnailBottomOverlayViewModelBadgeContainer,
+  ytd-thumbnail #overlays ytd-thumbnail-overlay-time-status-renderer {
+    margin: 0 !important;
+    padding: 0 2px 2px 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+  }
+
+  :is(yt-thumbnail-view-model, ytd-thumbnail) :is(badge-shape[class~="ytBadgeShapeThumbnailDefault"], badge-shape[class*="thumbnail-default"], .thumbnail-overlay-badge-shape badge-shape, #time-status) {
+    background: rgba(0, 0, 0, 0.75) !important;
+    color: #fff !important;
+    border-radius: 0 !important;
+    height: 14px !important;
+    min-height: 14px !important;
+    padding: 0 4px !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
+
+  :is(yt-thumbnail-view-model, ytd-thumbnail) :is(badge-shape[class~="ytBadgeShapeThumbnailDefault"], badge-shape[class*="thumbnail-default"], .thumbnail-overlay-badge-shape badge-shape, #time-status) :is(.ytBadgeShapeText, div, span) {
+    font: bold 11px/14px var(--rw-font) !important;
+    color: #fff !important;
+    letter-spacing: 0 !important;
+  }
+
+  :is(yt-thumbnail-view-model, ytd-thumbnail) :is(badge-shape[class~="ytBadgeShapeThumbnailDefault"], .thumbnail-overlay-badge-shape badge-shape) .ytBadgeShapeIcon {
+    display: none !important;
+  }
+
+  ytd-thumbnail-overlay-resume-playback-renderer #progress,
+  yt-thumbnail-overlay-progress-bar-view-model [class*="ProgressBarSegment"] {
+    background: var(--rw-red) !important;
+  }
+
+  ytd-search {
+    padding-top: 10px !important;
+  }
+
+  ytd-search #chip-bar,
+  ytd-search ytd-search-header-renderer #chip-bar,
+  ytd-search yt-chip-cloud-renderer {
+    display: none !important;
+  }
+
+  ytd-search ytd-search-header-renderer {
+    box-sizing: border-box !important;
+    max-width: 920px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+
+  ytd-two-column-search-results-renderer {
+    max-width: 920px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  ytd-two-column-search-results-renderer #primary {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 920px !important;
+    margin: 0 0 20px !important;
+    padding: 15px 20px 5px !important;
+    background: var(--rw-card) !important;
+    box-shadow: var(--rw-shadow) !important;
+  }
+
+  ytd-search ytd-section-list-renderer #contents > ytd-item-section-renderer > #contents > * {
+    margin: 0 0 15px !important;
+  }
+
+  ytd-search ytd-video-renderer ytd-thumbnail,
+  ytd-search ytd-playlist-renderer ytd-playlist-thumbnail,
+  ytd-search ytd-radio-renderer ytd-thumbnail {
+    flex: 0 0 196px !important;
+    width: 196px !important;
+    min-width: 196px !important;
+    max-width: 196px !important;
+    margin-right: 10px !important;
+  }
+
+  ytd-search .ytLockupViewModelHorizontal .ytLockupViewModelContentImage {
+    flex: 0 0 196px !important;
+    width: 196px !important;
+    min-width: 196px !important;
+    max-width: 196px !important;
+    margin-right: 10px !important;
+  }
+
+  ytd-search ytd-video-renderer #video-title,
+  ytd-search ytd-video-renderer #video-title yt-formatted-string,
+  ytd-search :is(ytd-playlist-renderer, ytd-radio-renderer, ytd-channel-renderer) :is(#video-title, #video-title *, #channel-title, #channel-title *, #text),
+  ytd-search .ytLockupViewModelHorizontal .ytLockupMetadataViewModelTitle,
+  ytd-search .ytLockupViewModelHorizontal .ytLockupMetadataViewModelTitle * {
+    color: var(--rw-blue) !important;
+    font: 18px/1.25 var(--rw-font) !important;
+    max-height: none !important;
+  }
+
+  ytd-search ytd-video-renderer #video-title:hover,
+  ytd-search .ytLockupMetadataViewModelTitle:hover * {
+    text-decoration: underline !important;
+  }
+
+  ytd-search ytd-video-renderer #title-wrapper {
+    margin: 0 0 2px !important;
+  }
+
+  ytd-search ytd-video-renderer #channel-info {
+    padding: 2px 0 !important;
+    margin: 0 !important;
+  }
+
+  ytd-search ytd-video-renderer #channel-thumbnail,
+  ytd-search ytd-video-renderer #avatar,
+  ytd-search .ytLockupViewModelHorizontal .ytLockupMetadataViewModelAvatar {
+    display: none !important;
+  }
+
+  ytd-search ytd-video-renderer #channel-info ytd-channel-name::before {
+    content: "by ";
+    font: 11px var(--rw-font);
+    color: var(--rw-muted);
+    margin-right: 3px;
+  }
+
+  ytd-search ytd-video-renderer :is(#description-text, .metadata-snippet-container, .metadata-snippet-text, .metadata-snippet-text *, yt-formatted-string.metadata-snippet-text) {
+    font: 13px/1.4 var(--rw-font) !important;
+    color: var(--rw-muted) !important;
+    margin-top: 4px !important;
+  }
+
+  ytd-search ytd-video-renderer :is(.metadata-snippet-container, .metadata-snippet-container-one-line) {
+    background: transparent !important;
+    padding: 0 !important;
+  }
+
+  ytd-search ytd-channel-renderer #avatar-section,
+  ytd-search ytd-channel-renderer #avatar {
+    width: 196px !important;
+    min-width: 196px !important;
+    margin-right: 10px !important;
+  }
+
+  ytd-search :is(ytd-badge-supported-renderer, yt-badge-supported-renderer) badge-shape:not([class*="Verified"]):not([class*="NoText"]) {
+    background: #fff !important;
+    border: 1px solid #ccc !important;
+    color: #767676 !important;
+    border-radius: 0 !important;
+    padding: 0 3px !important;
+    height: 15px !important;
+    font: bold 9px/15px var(--rw-font) !important;
+    text-transform: uppercase !important;
+  }
+
+  ytd-search :is(ytd-badge-supported-renderer, yt-badge-supported-renderer) badge-shape:not([class*="Verified"]) * {
+    font: bold 9px/15px var(--rw-font) !important;
+    color: #767676 !important;
+  }
+
+  ytd-search ytd-shelf-renderer #title,
+  ytd-search ytd-horizontal-card-list-renderer #title {
+    font: 15px var(--rw-font) !important;
+    color: var(--rw-text) !important;
+  }
+
+  ytd-watch-flexy {
+    --ytd-watch-flexy-sidebar-width: 402px !important;
+    --ytd-watch-flexy-sidebar-min-width: 300px !important;
+  }
+
+  ytd-watch-flexy #columns {
+    max-width: 1290px !important;
+    margin: 0 auto !important;
+  }
+
+  ytd-watch-flexy #primary,
+  ytd-watch-flexy #secondary {
+    padding-top: 10px !important;
+  }
+
+  ytd-watch-flexy :is(#player-container-outer, #player-container-inner, #player-container, #ytd-player, #container.ytd-player, #movie_player, .html5-video-player, .html5-video-container, video.html5-main-video) {
+    border-radius: 0 !important;
+  }
+
+  ytd-watch-metadata {
+    margin: 10px 0 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+
+  ytd-watch-metadata #title-row,
+  ytd-watch-metadata #title {
+    background: var(--rw-card) !important;
+    margin: 0 !important;
+  }
+
+  ytd-watch-metadata #title-row {
+    padding: 15px 15px 0 !important;
+  }
+
+  ytd-watch-metadata #title h1,
+  ytd-watch-metadata #title h1 yt-formatted-string {
+    font: 20px/1.3 var(--rw-font) !important;
+    color: var(--rw-text) !important;
+    font-weight: normal !important;
+    letter-spacing: 0 !important;
+    max-height: none !important;
+    -webkit-line-clamp: unset !important;
+  }
+
+  ytd-watch-metadata #top-row {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    margin: 0 !important;
+    padding: 12px 15px 10px !important;
+    background: var(--rw-card) !important;
+    box-shadow: var(--rw-shadow) !important;
+    border: 0 !important;
+  }
+
+  ytd-watch-metadata #owner {
+    display: grid !important;
+    grid-template-columns: 48px auto auto 1fr !important;
+    grid-template-rows: auto auto !important;
+    column-gap: 0 !important;
+    row-gap: 4px !important;
+    align-items: center !important;
+    margin: 0 !important;
+    min-width: 0 !important;
+    width: 100% !important;
+    padding-bottom: 12px !important;
+    border-bottom: 1px solid var(--rw-border) !important;
+  }
+
+  ytd-watch-metadata #owner ytd-video-owner-renderer {
+    display: contents !important;
+  }
+
+  ytd-watch-metadata #owner ytd-video-owner-renderer > a {
+    grid-column: 1 !important;
+    grid-row: 1 / span 2 !important;
+    align-self: start !important;
+    margin: 0 !important;
+  }
+
+  ytd-watch-metadata #owner :is(#avatar, #avatar img, yt-img-shadow, #avatar-stack, yt-avatar-shape, [class*="AvatarShapeHost"], [class*="AvatarShapeAvatarSize"], [class*="AvatarShape"] img) {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+    margin: 0 !important;
+  }
+
+  ytd-watch-metadata #owner #avatar-stack :is(yt-avatar-shape, [class*="AvatarShapeHost"], [class*="AvatarShapeAvatarSize"], [class*="AvatarShape"] img) {
+    width: 24px !important;
+    height: 24px !important;
+    min-width: 24px !important;
+  }
+
+  ytd-watch-metadata #owner #upload-info {
+    grid-column: 2 / span 2 !important;
+    grid-row: 1 !important;
+    margin: 0 0 0 10px !important;
+    align-self: end !important;
+    min-width: 0 !important;
+  }
+
+  ytd-watch-metadata #owner #upload-info :is(#channel-name, #channel-name a, #channel-name yt-formatted-string, yt-attributed-string, a) {
+    font: bold 13px var(--rw-font) !important;
+    color: var(--rw-text) !important;
+  }
+
+  ytd-watch-metadata #owner #owner-sub-count {
+    display: none !important;
+  }
+
+  ytd-watch-metadata #owner #purchase-button {
+    display: none !important;
+  }
+
+  ytd-watch-metadata #owner > #subscribe-button {
+    grid-column: 2 !important;
+    grid-row: 2 !important;
+    margin: 0 0 0 10px !important;
+    align-self: start !important;
+  }
+
+  ytd-watch-metadata #owner > .rw-subcount {
+    grid-column: 3 !important;
+    grid-row: 2 !important;
+    align-self: start !important;
+    justify-self: start !important;
+    position: relative;
+    height: 24px;
+    margin-left: 6px;
+    padding: 0 6px;
+    background: #fafafa;
+    border: 1px solid #ccc;
+    border-radius: 2px !important;
+    color: var(--rw-muted);
+    font: 11px/22px var(--rw-font);
+    white-space: nowrap;
+    box-sizing: border-box;
+  }
+
+  ytd-watch-metadata #owner > .rw-subcount::before {
+    content: "";
+    position: absolute;
+    left: -5px;
+    top: 7px;
+    border-style: solid;
+    border-width: 4px 5px 4px 0;
+    border-color: transparent #ccc transparent transparent;
+  }
+
+  ytd-watch-metadata #owner > .rw-views {
+    grid-column: 4 !important;
+    grid-row: 1 / span 2 !important;
+    justify-self: end !important;
+    align-self: end !important;
+    text-align: right;
+  }
+
+  ytd-watch-metadata #owner > .rw-views .rw-views-count {
+    font: 19px var(--rw-font);
+    color: #666;
+    white-space: nowrap;
+  }
+
+  ytd-subscribe-button-renderer :is(button, a)[class*="ShapeNext"] {
+    height: 24px !important;
+    padding: 0 8px 0 6px !important;
+    font: bold 12px var(--rw-font) !important;
+    border-radius: 2px !important;
+    box-shadow: none !important;
+  }
+
+  ytd-subscribe-button-renderer :is(button, a):is([class~="ytSpecButtonShapeNextFilled"], [class*="shape-next--filled"]) {
+    background: var(--rw-red) !important;
+    border: 1px solid var(--rw-red) !important;
+    color: #fff !important;
+  }
+
+  ytd-subscribe-button-renderer :is(button, a):is([class~="ytSpecButtonShapeNextFilled"], [class*="shape-next--filled"]):hover {
+    background: var(--rw-red-dark) !important;
+  }
+
+  ytd-subscribe-button-renderer :is(button, a):is([class~="ytSpecButtonShapeNextFilled"], [class*="shape-next--filled"])::before {
+    content: "";
+    display: inline-block;
+    width: 16px;
+    height: 12px;
+    margin-right: 6px;
+    background: var(--rw-subscribe-icon) no-repeat center / 16px 12px;
+  }
+
+  ytd-subscribe-button-renderer :is(button, a):is([class~="ytSpecButtonShapeNextTonal"], [class*="shape-next--tonal"]) {
+    background: #f8f8f8 !important;
+    border: 1px solid #d3d3d3 !important;
+    color: #555 !important;
+  }
+
+  ytd-subscribe-button-renderer :is(button, a) * {
+    color: inherit !important;
+    font: inherit !important;
+  }
+
+  ytd-watch-metadata #actions {
+    width: 100% !important;
+    margin: 8px 0 0 !important;
+    min-width: 0 !important;
+    justify-content: flex-start !important;
+  }
+
+  ytd-watch-metadata #actions-inner,
+  ytd-watch-metadata #actions #menu {
+    width: 100% !important;
+    justify-content: flex-start !important;
+  }
+
+  ytd-watch-metadata #actions :is(button, a)[class*="ShapeNext"],
+  ytd-watch-metadata #actions :is(button, a)[class*="shape-next"] {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    color: var(--rw-muted) !important;
+    height: 28px !important;
+    padding: 0 8px !important;
+    font: bold 11px var(--rw-font) !important;
+  }
+
+  ytd-watch-metadata #actions :is(button, a)[class*="ShapeNext"]:hover,
+  ytd-watch-metadata #actions :is(button, a)[class*="shape-next"]:hover {
+    color: var(--rw-text) !important;
+    background: transparent !important;
+  }
+
+  ytd-watch-metadata #actions :is(button, a) :is(yt-icon, svg, [class*="ShapeNextIcon"]) {
+    color: #888 !important;
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  ytd-watch-metadata #actions :is(button, a):hover :is(yt-icon, svg, [class*="ShapeNextIcon"]) {
+    color: #555 !important;
+  }
+
+  ytd-watch-metadata #actions :is(like-button-view-model, dislike-button-view-model) button[aria-pressed="true"] :is(yt-icon, svg, [class*="ShapeNextIcon"]) {
+    color: var(--rw-blue) !important;
+  }
+
+  ytd-watch-metadata #actions [class*="SegmentedButtonsWrapper"],
+  ytd-watch-metadata #actions segmented-like-dislike-button-view-model {
+    background: transparent !important;
+    border: 0 !important;
+  }
+
+  ytd-watch-metadata #actions [class*="SegmentedButtonsWrapper"]::after,
+  ytd-watch-metadata #actions like-button-view-model button::after {
+    display: none !important;
+  }
+
+  ytd-watch-metadata #actions :is(ytd-download-button-renderer, yt-button-view-model:has(button[aria-label="Clip"]), yt-button-view-model:has(button[aria-label="Thanks"]), yt-button-view-model:has(button[aria-label="Ask"]), yt-button-view-model:has(button[aria-label^="Ask "]), ytd-button-renderer:has(button[aria-label="Thanks"])) {
+    display: none !important;
+  }
+
+  ytd-watch-metadata #middle-row {
+    background: var(--rw-card) !important;
+    margin: 0 !important;
+    padding: 0 15px !important;
+  }
+
+  ytd-watch-metadata #bottom-row {
+    margin: 10px 0 0 !important;
+    padding: 0 !important;
+  }
+
+  ytd-watch-metadata #description {
+    background: var(--rw-card) !important;
+    box-shadow: var(--rw-shadow) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    cursor: default;
+  }
+
+  ytd-watch-metadata #description:hover {
+    background: var(--rw-card) !important;
+  }
+
+  ytd-watch-metadata #description-inner {
+    margin: 0 !important;
+    padding: 15px 15px 0 !important;
+  }
+
+  ytd-watch-metadata #description ytd-watch-info-text {
+    display: none !important;
+  }
+
+  ytd-watch-metadata #description-inner > .rw-published {
+    font: bold 13px var(--rw-font);
+    color: var(--rw-text);
+    margin: 0 0 6px;
+  }
+
+  ytd-watch-metadata #description-inner > .rw-published:empty {
+    display: none;
+  }
+
+  ytd-watch-metadata #description :is(ytd-text-inline-expander, #expanded, #snippet, yt-attributed-string, .ytAttributedStringHost, #plain-snippet-text) {
+    font: 13px/1.4 var(--rw-font) !important;
+    color: var(--rw-text-2) !important;
+  }
+
+  ytd-watch-metadata #description a {
+    color: var(--rw-link) !important;
+  }
+
+  ytd-watch-metadata #description ytd-text-inline-expander #ellipsis {
+    display: none !important;
+  }
+
+  ytd-watch-metadata #description ytd-text-inline-expander {
+    padding-bottom: 0 !important;
+  }
+
+  ytd-watch-metadata #description ytd-text-inline-expander :is(#expand, #collapse)[hidden] {
+    display: none !important;
+  }
+
+  ytd-watch-metadata #description ytd-text-inline-expander :is(#expand, #collapse):not([hidden]) {
+    display: block !important;
+    position: static !important;
+    width: calc(100% + 30px) !important;
+    margin: 10px -15px 0 !important;
+    padding: 0 !important;
+    height: 32px !important;
+    border-top: 1px solid var(--rw-border) !important;
+    background: var(--rw-card) !important;
+    font-size: 0 !important;
+    text-align: center !important;
+    line-height: 32px !important;
+  }
+
+  ytd-watch-metadata #description ytd-text-inline-expander :is(#expand, #collapse) * {
+    display: none !important;
+  }
+
+  ytd-watch-metadata #description ytd-text-inline-expander :is(#expand, #collapse)::after {
+    content: "Show more";
+    font: bold 11px/32px var(--rw-font);
+    color: var(--rw-muted);
+    text-transform: uppercase;
+  }
+
+  ytd-watch-metadata #description ytd-text-inline-expander #collapse::after {
+    content: "Show less";
+  }
+
+  ytd-watch-metadata #description ytd-text-inline-expander :is(#expand, #collapse):hover::after {
+    color: var(--rw-text);
+  }
+
+  ytd-watch-metadata #description ytd-text-inline-expander #expand-sizer {
+    display: none !important;
+  }
+
+  ytd-watch-metadata #description :is(#ticket-shelf, #merch-shelf, ytd-merch-shelf-renderer, #video-summary, ytd-video-description-infocards-section-renderer, ytd-video-description-course-section-renderer, ytd-video-description-transcript-section-renderer, yt-video-attributes-section-view-model, ytd-video-description-music-section-renderer, ytd-horizontal-card-list-renderer) {
+    display: none !important;
+  }
+
+  ytd-watch-flexy :is(#ticket-shelf, #merch-shelf, ytd-merch-shelf-renderer, #clarify-box, ytd-clarification-renderer, ytd-info-panel-container-renderer, #shopping-timely-shelf, ytd-reel-shelf-renderer) {
+    display: none !important;
+  }
+
+  ytd-watch-flexy ytd-comments#comments {
+    display: block !important;
+    margin: 10px 0 20px !important;
+    padding: 15px !important;
+    background: var(--rw-card) !important;
+    box-shadow: var(--rw-shadow) !important;
+  }
+
+  ytd-comments-header-renderer #title,
+  ytd-comments-header-renderer #count,
+  ytd-comments-header-renderer h2,
+  ytd-comments-header-renderer h2 * {
+    font: bold 13px var(--rw-font) !important;
+    color: var(--rw-text) !important;
+    text-transform: uppercase !important;
+  }
+
+  ytd-comments-header-renderer {
+    margin: 0 0 15px !important;
+  }
+
+  :is(ytd-comment-view-model, ytd-comment-renderer) #author-text,
+  :is(ytd-comment-view-model, ytd-comment-renderer) #author-text * {
+    font: bold 13px var(--rw-font) !important;
+    color: var(--rw-link) !important;
+  }
+
+  :is(ytd-comment-view-model, ytd-comment-renderer) #published-time-text,
+  :is(ytd-comment-view-model, ytd-comment-renderer) #published-time-text * {
+    font: 11px var(--rw-font) !important;
+    color: var(--rw-muted) !important;
+  }
+
+  :is(ytd-comment-view-model, ytd-comment-renderer) #content-text,
+  :is(ytd-comment-view-model, ytd-comment-renderer) #content-text * {
+    font: 13px/1.4 var(--rw-font) !important;
+    color: var(--rw-text) !important;
+  }
+
+  :is(ytd-comment-view-model, ytd-comment-renderer) #vote-count-middle {
+    font: bold 11px var(--rw-font) !important;
+    color: var(--rw-muted) !important;
+  }
+
+  :is(ytd-comment-view-model, ytd-comment-renderer) #author-thumbnail :is(img, yt-img-shadow, #img, yt-avatar-shape, [class*="AvatarShape"]) {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  ytd-comment-thread-renderer {
+    margin-bottom: 12px !important;
+  }
+
+  ytd-watch-flexy #secondary-inner {
+    background: transparent !important;
+  }
+
+  ytd-watch-flexy #related {
+    margin: 0 !important;
+    padding: 15px 15px 5px !important;
+    background: var(--rw-card) !important;
+    box-shadow: var(--rw-shadow) !important;
+  }
+
+  #related :is(yt-related-chip-cloud-renderer, yt-chip-cloud-renderer, chip-bar-view-model, #header > *:has(chip-bar-view-model)),
+  #related ytd-item-section-renderer > #header {
+    display: none !important;
+  }
+
+  #related ytd-watch-next-secondary-results-renderer #items::before {
+    content: "Up next";
+    display: block;
+    margin: 0 0 10px;
+    font: 13px var(--rw-font);
+    color: var(--rw-text);
+  }
+
+  #related ytd-item-section-renderer > #contents > :first-child {
+    border-bottom: 1px solid var(--rw-border) !important;
+    padding-bottom: 12px !important;
+    margin-bottom: 12px !important;
+  }
+
+  #related :is(yt-lockup-view-model, ytd-compact-video-renderer, ytd-compact-radio-renderer, ytd-compact-playlist-renderer) {
+    margin: 0 0 10px !important;
+    padding: 0 !important;
+  }
+
+  #related .ytLockupViewModelHorizontal {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  #related .ytLockupViewModelHorizontal .ytLockupViewModelContentImage,
+  #related ytd-compact-video-renderer ytd-thumbnail {
+    flex: 0 0 168px !important;
+    width: 168px !important;
+    min-width: 168px !important;
+    max-width: 168px !important;
+    margin-right: 8px !important;
+  }
+
+  #related .ytLockupMetadataViewModelAvatar {
+    display: none !important;
+  }
+
+  #related :is(.ytLockupMetadataViewModelTitle, .ytLockupMetadataViewModelTitle *, #video-title) {
+    font: bold 13px/1.3 var(--rw-font) !important;
+    color: var(--rw-text) !important;
+    letter-spacing: 0 !important;
+  }
+
+  #related :is(.ytLockupMetadataViewModelTitle, #video-title):hover,
+  #related :is(.ytLockupMetadataViewModelTitle, #video-title):hover * {
+    color: var(--rw-blue) !important;
+  }
+
+  #related .ytLockupMetadataViewModelHost,
+  #related .ytLockupMetadataViewModelTextContainer {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  #related ytd-continuation-item-renderer button,
+  #related ytd-continuation-item-renderer :is(button, a)[class*="ShapeNext"] {
+    width: 100% !important;
+  }
+
+  ytd-watch-flexy[theater] #full-bleed-container,
+  ytd-watch-flexy[fullscreen] #full-bleed-container {
+    background: #000 !important;
+  }
+
+  #movie_player:not(.ad-showing) :is(.ytp-play-progress, .ytp-swatch-background-color) {
+    background: #e52d27 !important;
+    background-image: none !important;
+  }
+
+  #movie_player .ytp-scrubber-button {
+    background: #e52d27 !important;
+    border-radius: 50% !important;
+  }
+
+  #movie_player .ytp-decorated-scrubber-button {
+    display: none !important;
+  }
+
+  #movie_player :is(.ytp-left-controls, .ytp-right-controls, .ytp-right-controls-left, .ytp-right-controls-right, .ytp-time-wrapper, .ytp-time-wrapper-delhi, .ytp-volume-area, .ytp-chapter-container, .ytp-chapter-title, .ytp-time-display) {
+    background: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    border-radius: 0 !important;
+  }
+
+  #movie_player .ytp-button {
+    border-radius: 0 !important;
+    background: transparent !important;
+  }
+
+  #movie_player .ytp-chrome-bottom {
+    border-radius: 0 !important;
+  }
+
+  #movie_player.ytp-disable-bottom-gradient .ytp-gradient-bottom {
+    display: block !important;
+  }
+
+  #movie_player :is(.ytp-time-display, .ytp-time-display *) {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 12px !important;
+  }
+
+  #movie_player .ytp-autonav-toggle-button-container,
+  #movie_player .ytp-autonav-toggle-button {
+    border-radius: 7px !important;
+  }
+
+  :is(ytd-menu-popup-renderer, ytd-multi-page-menu-renderer, tp-yt-paper-listbox, yt-sheet-view-model, yt-list-view-model, ytd-simple-menu-header-renderer, ytd-unified-share-panel-renderer, ytd-add-to-playlist-renderer) {
+    background: #fff !important;
+    border-radius: 0 !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25) !important;
+    border: 1px solid #d3d3d3 !important;
+  }
+
+  :is(ytd-menu-popup-renderer, ytd-multi-page-menu-renderer, tp-yt-paper-listbox, yt-sheet-view-model, yt-list-view-model) :is(yt-formatted-string, span, .ytListItemViewModelTitle) {
+    font: 13px var(--rw-font) !important;
+    color: var(--rw-text) !important;
+  }
+
+  ytd-browse[page-subtype="channels"] ytd-two-column-browse-results-renderer,
+  ytd-browse[page-subtype="channels"] #contentContainer,
+  ytd-browse[page-subtype="channels"] tp-yt-app-header-layout {
+    background: var(--rw-bg) !important;
+  }
+
+  ytd-browse[page-subtype="channels"] :is(yt-page-header-renderer, ytd-tabbed-page-header) {
+    background: var(--rw-card) !important;
+    box-shadow: var(--rw-shadow) !important;
+  }
+
+  ytd-browse[page-subtype="channels"] yt-page-header-view-model :is(h1, h1 *) {
+    font: 24px var(--rw-font) !important;
+    color: var(--rw-text) !important;
+  }
+
+  yt-tab-group-shape [class*="TabShape"],
+  tp-yt-paper-tab {
+    font: bold 11px var(--rw-font) !important;
+    text-transform: uppercase !important;
+    color: var(--rw-muted) !important;
+  }
+
+  yt-tab-group-shape [class*="TabShapeTabSelected"],
+  tp-yt-paper-tab.iron-selected {
+    color: var(--rw-text) !important;
+  }
+
+  yt-tab-group-shape [class*="TabShapeTabSelectedBar"],
+  #tabs-inner-container tp-yt-paper-tabs #selectionBar {
+    background: var(--rw-red) !important;
+    border-color: var(--rw-red) !important;
+  }
+
+  chip-shape [class~="ytChipShapeChip"],
+  chip-shape [class*="chip-shape-wiz__chip"] {
+    background: #f8f8f8 !important;
+    border: 1px solid #d3d3d3 !important;
+    color: var(--rw-text-2) !important;
+    border-radius: 2px !important;
+    height: 26px !important;
+    padding: 0 10px !important;
+    box-sizing: border-box !important;
+    font: bold 11px var(--rw-font) !important;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05) !important;
+  }
+
+  chip-shape [class~="ytChipShapeChip"]:hover {
+    background: #f0f0f0 !important;
+    border-color: #c6c6c6 !important;
+  }
+
+  chip-shape [class~="ytChipShapeActive"],
+  chip-shape [class*="chip-shape-wiz--active"] {
+    background: #767676 !important;
+    border-color: #767676 !important;
+    color: #fff !important;
+  }
+
+  chip-shape [class~="ytChipShapeChip"] *,
+  chip-shape [class*="chip-shape-wiz__chip"] * {
+    font: inherit !important;
+    color: inherit !important;
+  }
+
+  @media (min-width: 1500px) {
+    ytd-rich-grid-renderer {
+      --rw-cols: 5;
+    }
+  }
+
+  @media (min-width: 1780px) {
+    ytd-rich-grid-renderer {
+      --rw-cols: 6;
+    }
+  }
+
+  @media (max-width: 1100px) {
+    ytd-rich-grid-renderer {
+      --rw-cols: 3;
+    }
+  }
+
+  @media (max-width: 800px) {
+    ytd-rich-grid-renderer {
+      --rw-cols: 2;
+    }
+  }
+}
